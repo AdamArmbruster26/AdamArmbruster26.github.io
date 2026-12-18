@@ -5,11 +5,12 @@
 - Host: Adam Armbruster (Managing Partner, Armbruster and Associates)
 - Producer: Jim DeLa
 - Station: WWSB ABC7, Sarasota, Florida (Gray Television)
-- Episodes: 69 (2024-07-12 to 2026-11-05); Guests: 67
+- Episodes: 70 (2024-07-12 to 2026-12-17); Guests: 68
 - Show pages: [mysuncoast](https://www.mysuncoast.com/news/podcasts/a-list-talks/), [Podbean](https://alisttalks.podbean.com/), [Spotify](https://open.spotify.com/show/5HSsgX55dYVKeTWGG2gXeB), [Apple Podcasts](https://podcasts.apple.com/us/podcast/a-list-talks-with-adam-armbruster/id1795109198)
 
 ## Episodes
 
+- [2026-12-17 - Bob Garbutt: A-List Talks with Bob Garbutt, a master of the Art of the Sale](https://adamarmbruster26.github.io/episodes/2026-12-17-bob-garbutt-art-of-the-sale/): Retail strategy, the art of the sale, and contrarian marketing. Bob Garbutt shares how an unplanned weekend filling in on the sales floor at Colder's Furniture in Milwaukee launched a career that took him to president of the company and the voice of its TV commercials for 22 years. He breaks down his retail philosophy—delivering comfort conveniently, asking critical questions at non-critical times, pioneering same-day delivery, and doubling ads during snowstorms.
 - [2026-11-05 - Eric Kent: A-List Talks with consultant Eric Kent](https://adamarmbruster26.github.io/episodes/2026-11-05-eric-kent-business-consultant/): Entrepreneurship and business consulting. Adam meets Eric Kent, an entrepreneur who started selling suits in the family business and has become a sought-after business consultant.
 - [2026-11-04 - Dr. Davis Schneiderman: A-List Talks with Ringling College’s Dr. Davis Schneiderman](https://adamarmbruster26.github.io/episodes/2026-11-04-dr-davis-schneiderman-ringling-college/): Higher education, art and design. Adam meets Dr. Davis Schneiderman, the new president of Ringling College of Art and Design. He is a nationally recognized higher-education leader whose career spans art and design practice, institutional leadership, and the integration of emerging technologies into creative education.
 - [2026-10-28 - Mike Modrick: A-List Talks with ABC7’s Mike Modrick on weather and a life in TV](https://adamarmbruster26.github.io/episodes/2026-10-28-mike-modrick-weather-and-life-in-tv/): Weather and a life in TV. ABC7 meteorologist Mike Modrick talks about his life in TV and what it takes to bring morning weather to viewers.
@@ -83,6 +84,7 @@
 ## Guests
 
 - [Amy Schmidt](https://adamarmbruster26.github.io/guests/amy-schmidt/)
+- [Bob Garbutt](https://adamarmbruster26.github.io/guests/bob-garbutt/) - Colder's Furniture
 - [Bruce Burchmore](https://adamarmbruster26.github.io/guests/bruce-burchmore/)
 - [Carl Reynolds](https://adamarmbruster26.github.io/guests/carl-reynolds/)
 - [Cathy Rustin](https://adamarmbruster26.github.io/guests/cathy-rustin/) - First Light Realty
