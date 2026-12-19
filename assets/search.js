@@ -50,7 +50,12 @@
     var list=document.getElementById('list'), goto=document.getElementById('goto'), count=document.getElementById('count');
     var items;
     if(q.trim()){ items=score(q).map(function(r){var d=Object.assign({},DATA[r.i]); d._r=r; return d;}); }
-    else { items=DATA.slice().sort(function(a,b){return b.date.localeCompare(a.date);}); }
+    else {
+      items=DATA.map(function(d,i){return {d:d,i:i};}).sort(function(a,b){
+        var c=b.d.date.localeCompare(a.d.date);
+        return c || (b.i-a.i);
+      }).map(function(x){return x.d;});
+    }
     items=items.filter(function(d){return (!cat||d.category===cat)&&(!yr||d.date.indexOf(yr)===0);});
     goto.innerHTML='';
     if(q.trim() && items.length){
