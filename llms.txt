@@ -5,11 +5,12 @@
 - Host: Adam Armbruster (Managing Partner, Armbruster and Associates)
 - Producer: Jim DeLa
 - Station: WWSB ABC7, Sarasota, Florida (Gray Television)
-- Episodes: 71 (2024-07-12 to 2026-12-18); Guests: 68
+- Episodes: 72 (2024-07-12 to 2026-12-18); Guests: 69
 - Show pages: [mysuncoast](https://www.mysuncoast.com/news/podcasts/a-list-talks/), [Podbean](https://alisttalks.podbean.com/), [Spotify](https://open.spotify.com/show/5HSsgX55dYVKeTWGG2gXeB), [Apple Podcasts](https://podcasts.apple.com/us/podcast/a-list-talks-with-adam-armbruster/id1795109198)
 
 ## Episodes
 
+- [2026-12-18 - Craig O’Keefe: A-List Talks with Craig O’Keefe, the creator of ‘The Sixties Show’](https://adamarmbruster26.github.io/episodes/2026-12-18-craig-okeefe-the-sixties-show/): The Sixties Show, a live note-for-note multimedia concert. Craig O’Keefe, creator and producer of The Sixties Show, describes the Off-Broadway-born touring multimedia concert coming to Sarasota’s Van Wezel Performing Arts Hall on January 21, 2027 at 7:00 p.m. A professional musician since age 15 who was signed to Universal and Warner Brothers and played bass for The Rascals on their 60th anniversary tour, he explains the live note-for-note band with no samples or backing tracks, the audition of more than 300 musicians, and the climb from a three-person restaurant gig to theaters across North America, with London’s West End and a Las Vegas residency in development.
 - [2026-12-18 - Tim Walsh: A-List Talks with Tim Walsh’s Top 20 Toys of All Time](https://adamarmbruster26.github.io/episodes/2026-12-18-tim-walsh-top-20-toys/): The top 20 toys and games of all time. Toy historian Tim Walsh returns to count down the top 20 most popular and enduring toys and games of all time, including Barbie, G.I. Joe, Ken, the Teddy Bear, Mr. Potato Head, Big Wheel and the Green Machine, Matchbox and Hot Wheels, Crayola Crayons, LEGO, Play-Doh, the Super Ball, the Wiffle Ball, the Super Soaker, the Frisbee, Slip 'N Slide, Monopoly, Scrabble, Jenga, Trivial Pursuit, Uno, Rock 'Em Sock 'Em Robots and Twister. He shares the stories behind them, including Twister's 60th anniversary and the Tonight Show appearance that turned a Sears rejection into 3 million copies sold in 1966, plus his new Oppenheim Toy Portfolio Award-winning preschool game Plunger Pop and why traditional games will always coexist with screens.
 - [2026-12-17 - Bob Garbutt: A-List Talks with Bob Garbutt, a master of the Art of the Sale](https://adamarmbruster26.github.io/episodes/2026-12-17-bob-garbutt-art-of-the-sale/): Retail strategy, the art of the sale, and contrarian marketing. Bob Garbutt shares how an unplanned weekend filling in on the sales floor at Colder's Furniture in Milwaukee launched a career that took him to president of the company and the voice of its TV commercials for 22 years. He breaks down his retail philosophy—delivering comfort conveniently, asking critical questions at non-critical times, pioneering same-day delivery, and doubling ads during snowstorms.
 - [2026-11-05 - Eric Kent: A-List Talks with consultant Eric Kent](https://adamarmbruster26.github.io/episodes/2026-11-05-eric-kent-business-consultant/): Entrepreneurship and business consulting. Adam meets Eric Kent, an entrepreneur who started selling suits in the family business and has become a sought-after business consultant.
@@ -94,6 +95,7 @@
 - [Christine Johnson](https://adamarmbruster26.github.io/guests/christine-johnson/) - Big Waters Land Trust
 - [Christine Marvin](https://adamarmbruster26.github.io/guests/christine-marvin/) - Marvin Windows
 - [Cinzia Forbes](https://adamarmbruster26.github.io/guests/cinzia-forbes/) - Mazzone Olive Oil
+- [Craig O’Keefe](https://adamarmbruster26.github.io/guests/craig-okeefe/) - The Sixties Show
 - [Daniel Lear](https://adamarmbruster26.github.io/guests/daniel-lear/) - Lear Studio
 - [Dave Harmon](https://adamarmbruster26.github.io/guests/dave-harmon/) - Wine.com
 - [David Chessler](https://adamarmbruster26.github.io/guests/david-chessler/) - Crave-n-Go kiosks (Just Baked)
